@@ -603,3 +603,54 @@ critical to the study development process to obtain proper permits or
 connect with researchers with existing permits for study species.
 
 ## How should we approach species prioritization for tracking birds in relation to offshore wind energy development? {#prioritization .unnumbered}
+
+Several existing guidance documents and frameworks have identified
+criteria that can be used to prioritize research and monitoring
+activities for birds in relation to offshore wind energy development
+(Avian Displacement Guidance Committee, 2024; Regional Synthesis
+Workgroup of the Environmental Technical Working Group, 2023; Williams
+et al., 2024).  Additionally, existing species vulnerability indices
+(Kelsey, 2025; Robinson Willmott et al., 2013) and forthcoming
+(2026–2027) updates to the U.S. Atlantic avian vulnerability assessment
+can inform avian species prioritization for offshore wind-related
+studies. However, each research project is likely to have different
+considerations relating to factors such as geographic focus, funding
+sources, etc. (Regional Synthesis Workgroup of the Environmental
+Technical Working Group, 2023).
+
+This FAQ focuses specifically on prioritizing focal species for avian
+movement studies in relation to offshore wind development using the
+Motus Wildlife Tracking System. These recommendations therefore focus
+primarily on small-bodied avian species (e.g., passerines, shorebirds)
+that are uniquely suited to the Motus system because they are either too
+small to carry GPS/satellite tags or have other logistical or bird
+safety issues that limit the use of such tags. When selecting focal
+species, we recommend prioritizing research on focal species
+hypothesized to have elevated risk levels from offshore wind
+development, as well as other factors such as logistical feasibility.
+
+### How to Asses Risk for Offshore Wind Energy Development
+
+Broadly, potential risk to birds is determined by a combination of three
+factors: exposure, conditions and stimuli, and vulnerability (Figure 1;
+Crichton, 1999; Goodale & Milman, 2016; Williams et al., 2024). Exposure
+is the amount that an animal overlaps spatially or temporarily with the
+wind facility, including a species’ distribution offshore and whether
+flight altitudes overlap with the rotor-swept zone. Conditions and
+stimuli are attributes of a wind facility (e.g., lighting, distance from
+shore, turbine spacing) that may influence how individuals respond to
+the presence of offshore wind development. The final component of risk
+is vulnerability, which encompasses an individual bird’s sensitivity to
+effect (e.g., a bird’s morphology, behavior, habitat flexibility) and
+the population’s sensitivity to effect (e.g., related to demographics,
+population size, life history, and conservation status). These three
+factors are considered in offshore wind energy risk assessments as well
+as in avian vulnerability assessments (e.g., Kelsey, 2025; Robinson
+Willmott et al., 2013).
+
+![Figure 1. Exposure, conditions and stimuli, and vulnerability combine
+to determine the effects of offshore wind energy development on birds.
+These same considerations should also be considered when selecting focal
+species for avian tracking studies offshore in relation to offshore wind
+development. (Figure sourced from Williams et al., 2024. Modified from
+Crichton, 1999; Goodale & Milman, 2016).](images/Figure 1.png){#fig1}
