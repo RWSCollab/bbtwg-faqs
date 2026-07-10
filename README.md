@@ -1,3 +1,0 @@
-# FAQs Answered: Tracking Birds and Bats in Relation to Offshore Wind Energy Using the Motus Wildlife Tracking System
-
-This document provides responses to Frequently Asked Questions (FAQs) developed by the Bird and Bat Tracking Working Group of the Regional Wildlife Science Collaborative (RWSC). These FAQs address immediate information needs raised by stakeholders seeking guidance on the design and coordination of bird and bat tracking studies related to offshore wind energy development. They are focused intentionally on high-priority topics where near-term clarity is needed; they are not intended to serve as comprehensive tracking guidance.
