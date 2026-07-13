@@ -2,45 +2,112 @@ project:
   type: website
 
 website:
-  reader-mode: false
-
+  page-navigation: true
   title: "FAQs Answered: Tracking Birds and Bats in Relation to Offshore Wind Energy Using the Motus Wildlife Tracking System"
   site-url: "https://rwscollab.github.io/bbtwg-faqs/"
   repo-url: https://github.com/RWSCollab/bbtwg-faqs
   back-to-top-navigation: true
 
   navbar:
+    search: true
     background: light
     logo: "/images/RWSC_Logo_notext.png"
+    
+  page-footer:
+    left: "&copy; CC-By-NC-ND RWSC Bird & Bat Tracking Working Group, 2026"
+    right: <img src="/images/RWSC_logo_text.png" width="125">
+    
+  search:
+    location: sidebar
+    type: textbox
 
   sidebar:
-    style: "docked"
-    search: true
+    title: FAQs Answered - Tracking Birds & Bats
     logo: "/images/RWSC_7hex.png"
     pinned: true
     align: "center"
+    tools:
+      - icon: globe
+        href: https://rwsc.org
+        text: "rwsc.org"
+      - icon: github
+        href: https://github.com/RWSCollab/bbtwg-faqs
+        text: "github"
+      - icon: cloud-download
+        href: https://rwscorg.sharepoint.com/:b:/s/BirdandBatSubcommittee/IQBlT06GTeAcR4O4Q11jc_JoAWCfgF7QcTqUDjHt9cTvOaU?e=8nn41N
+        text: "download pdf"
+  
+    style: "docked"
+    search: true
     collapse-level: 2
+       
     contents:
      - href: index.qmd#intro
        text: Introduction
+       
+     - text: "---"
 
      - href: index.qmd#why
        text: Why should all bird and bat tracking efforts in relation to offshore wind energy development be coordinated through the RWSC Bird and Bat Tracking Working Group?
-       
+     
+     - text: "---"
+     
      - href: index.qmd#process
        text: What is the process for coordinating bird and bat tracking efforts through the RWSC Bird and Bat Tracking Working Group?
+       
+     - text: "---"
        
      - href: index.qmd#datamgmt
        text: How should Motus data and metadata be managed for offshore bird and bat tracking studies?
      
+     - text: "---"
+     
      - href: index.qmd#esa
        text: What special considerations are there for tagging bird and bat species listed under the U.S. Endangered Species Act?
        
+     - text: "---"
+     
      - href: index.qmd#prioritization
        text: How should we approach species prioritization for tracking birds in relation to offshore wind energy development?
-  page-footer:
-    left: "&copy; CC-By-NC-ND RWSC Bird & Bat Tracking Working Group, 2026"
-    right: <img src="/images/RWSC_logo_text.png" width="125">
+       
+     - text: "---"
+     
+     - href: index.qmd#bats
+       text: Which bat species should be prioritized for coastal and offshore tracking studies?
+  
+     - text: "---"
+     
+     - href: index.qmd#freq
+       text: What Motus tag frequencies are available, and how should researchers select which one to use?
+       
+     - text: "---"
+     
+     - href: index.qmd#deploy
+       text: Where and when should Motus compatible tags be deployed for studying birds and bats in relation to offshore wind development?
+
+     - text: "---"
+     
+     - href: index.qmd#tagspecs
+       text: What Motus tag specifications should be used for tracking study species offshore?
+
+     - text: "---"
+     
+     - href: index.qmd#bats
+       text: What are the recommended tag attachment methods for bats?
+
+     - text: "---"
+     
+     - href: index.qmd#coverage
+       text: Where would additional Motus station coverage be useful for understanding offshore movements in the U.S. Atlantic?
+
+     - text: "---"
+
+     - href: index.qmd#acronyms
+       text: Acronyms
+     - href: index.qmd#glossary
+       text: Glossary
+     - href: index.qmd#lit
+       text: Literature Cited
 
   favicon: "/images/RWSC_7hex.png"
 
@@ -49,13 +116,12 @@ format:
     theme:
       - cosmo
       - rwsc.scss
-    code-link: true
+    code-copy: true
+    code-overflow: wrap
+    toc: true
     toc-title: "On this page"
-    author-meta: "Regional Wildlife Science Collaborative"
     callout-appearance: simple
     link-external-newwindow: true
-
-editor: visual
 
 filters:
   - include-files.lua
