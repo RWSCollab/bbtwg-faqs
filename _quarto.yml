@@ -7,7 +7,7 @@ website:
   site-url: "https://rwscollab.github.io/bbtwg-faqs/"
   repo-url: https://github.com/RWSCollab/bbtwg-faqs
   back-to-top-navigation: true
-  favicon: "/images/RWSC_7hex.png"
+  favicon: "/images/t_RWSC_7hex.png"
   
   navbar:
     search: true
