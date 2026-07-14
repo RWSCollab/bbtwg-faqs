@@ -7,7 +7,8 @@ website:
   site-url: "https://rwscollab.github.io/bbtwg-faqs/"
   repo-url: https://github.com/RWSCollab/bbtwg-faqs
   back-to-top-navigation: true
-
+  favicon: "/images/RWSC_7hex.png"
+  
   navbar:
     search: true
     background: light
@@ -23,13 +24,13 @@ website:
 
   sidebar:
     title: FAQs Answered - Tracking Birds & Bats
-    logo: "/images/RWSC_7hex.png"
+    logo: "/images/t_RWSC_BB.png"
     pinned: true
     align: "center"
     tools:
       - icon: globe
-        href: https://rwsc.org
-        text: "rwsc.org"
+        href: https://rwsc.org/bird-bat-subcommittee/bird-bat-tracking/
+        text: "BBTWG webpage"
       - icon: github
         href: https://github.com/RWSCollab/bbtwg-faqs
         text: "github"
@@ -37,79 +38,66 @@ website:
         href: https://rwscorg.sharepoint.com/:b:/s/BirdandBatSubcommittee/IQBlT06GTeAcR4O4Q11jc_JoAWCfgF7QcTqUDjHt9cTvOaU?e=8nn41N
         text: "download pdf"
   
-    style: "docked"
+    style: "floating"
     search: true
-    collapse-level: 2
+    collapse-level: 1
        
     contents:
-     - href: index.qmd#intro
-       text: Introduction
-       
-     - text: "---"
+      - href: index.qmd
+        text: Introduction
+      
+      - text: "---"
+        
+      - section: FAQs
+        href: index.qmd#why
+        contents:
+          - href: index.qmd#why
+            text: Why should all bird and bat tracking efforts in relation to offshore wind energy development be coordinated through the RWSC Bird and Bat Tracking Working Group?
+            
+          - href: index.qmd#process
+            text: What is the process for coordinating bird and bat tracking efforts through the RWSC Bird and Bat Tracking Working Group?
+            
+          - href: index.qmd#datamgmt
+            text: How should Motus data and metadata be managed for offshore bird and bat tracking studies?
+            
+          - href: index.qmd#esa
+            text: What special considerations are there for tagging bird and bat species listed under the U.S. Endangered Species Act?
+            
+          - href: index.qmd#prioritization
+            text: How should we approach species prioritization for tracking birds in relation to offshore wind energy development?
 
-     - href: index.qmd#why
-       text: Why should all bird and bat tracking efforts in relation to offshore wind energy development be coordinated through the RWSC Bird and Bat Tracking Working Group?
+          - href: index.qmd#bats
+            text: Which bat species should be prioritized for coastal and offshore tracking studies?
+            
+          - href: index.qmd#freq
+            text: What Motus tag frequencies are available, and how should researchers select which one to use?
+            
+          - href: index.qmd#deploy
+            text: Where and when should Motus compatible tags be deployed for studying birds and bats in relation to offshore wind development?
+            
+          - href: index.qmd#tagspecs
+            text: What Motus tag specifications should be used for tracking study species offshore?
+            
+          - href: index.qmd#attach
+            text: What are the recommended tag attachment methods for bats?
+            
+          - href: index.qmd#coverage
+            text: Where would additional Motus station coverage be useful for understanding offshore movements in the U.S. Atlantic?
      
-     - text: "---"
-     
-     - href: index.qmd#process
-       text: What is the process for coordinating bird and bat tracking efforts through the RWSC Bird and Bat Tracking Working Group?
-       
-     - text: "---"
-       
-     - href: index.qmd#datamgmt
-       text: How should Motus data and metadata be managed for offshore bird and bat tracking studies?
-     
-     - text: "---"
-     
-     - href: index.qmd#esa
-       text: What special considerations are there for tagging bird and bat species listed under the U.S. Endangered Species Act?
-       
-     - text: "---"
-     
-     - href: index.qmd#prioritization
-       text: How should we approach species prioritization for tracking birds in relation to offshore wind energy development?
-       
-     - text: "---"
-     
-     - href: index.qmd#bats
-       text: Which bat species should be prioritized for coastal and offshore tracking studies?
-  
-     - text: "---"
-     
-     - href: index.qmd#freq
-       text: What Motus tag frequencies are available, and how should researchers select which one to use?
-       
-     - text: "---"
-     
-     - href: index.qmd#deploy
-       text: Where and when should Motus compatible tags be deployed for studying birds and bats in relation to offshore wind development?
-
-     - text: "---"
-     
-     - href: index.qmd#tagspecs
-       text: What Motus tag specifications should be used for tracking study species offshore?
-
-     - text: "---"
-     
-     - href: index.qmd#bats
-       text: What are the recommended tag attachment methods for bats?
-
-     - text: "---"
-     
-     - href: index.qmd#coverage
-       text: Where would additional Motus station coverage be useful for understanding offshore movements in the U.S. Atlantic?
-
-     - text: "---"
-
-     - href: index.qmd#acronyms
-       text: Acronyms
-     - href: index.qmd#glossary
-       text: Glossary
-     - href: index.qmd#lit
-       text: Literature Cited
-
-  favicon: "/images/RWSC_7hex.png"
+      - text: "---"      
+      
+      - href: index.qmd#acronyms
+        text: Acronyms
+      
+      - text: "---"
+      
+      - href: index.qmd#glossary
+        text: Glossary of Terms
+        
+      - text: "---"
+      
+      - href: index.qmd#lit
+        text: Literature Cited
 
 format:
   html:
@@ -119,9 +107,10 @@ format:
     code-copy: true
     code-overflow: wrap
     toc: true
-    toc-title: "On this page"
     callout-appearance: simple
     link-external-newwindow: true
+    number-sections: true
+    number-depth: 2
 
 filters:
   - include-files.lua
