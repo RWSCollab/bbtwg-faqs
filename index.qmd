@@ -511,110 +511,6 @@ form](https://forms.office.com/Pages/ResponsePage.aspx?id=uhBOd1L2EkGDeqEqbJs7ei
 
 # Species Selection {#species}
 
-## Tagging Endangered Species {#esa}
-
-### What special considerations are there for tagging bird and bat species listed under the U.S. Endangered Species Act?
-
-### General permit requirements
-
-Capture, handling, and/or tagging of birds and bats is subject to
-permitting by various authorities. When planning a tracking study, it is
-the responsibility of the PI(s) (hereafter also called “researcher(s)”)
-to account for lead times for obtaining all required permits prior to
-starting the proposed work. Required permits may include:
-
-- Federal permits (e.g., U.S. Geological Survey Federal Banding and
-  Marking Permit): For birds, attachment of any type of tracking device
-  requires a federal bird banding and marking permit issued by the USGS
-  Bird Banding Laboratory (BBL) with specific authorization for tag
-  attachment on the focal species.
-
-- State collecting or marking permits are required for all bird and bat
-  tagging efforts in the state(s) where tags are to be deployed.
-
-- Local permits and/or permissions are commonly required from landowners
-  who own property on which capture/tagging activity occurs (for
-  example, a permit from U.S. Fish and Wildlife Service for work in a
-  National Wildlife Refuge, or from a town or city for work in a
-  municipal park).
-
-- Animal Care Approval from an institution or approved organization may
-  be necessary before animal handling is permitted (typically known as
-  an IACUC after the Institutional Animal Care and Use Committees that
-  provide these approvals for universities).
-
-### Permits for ESA-listed species
-
-Handling Endangered Species Act (ESA)-listed species in the U.S.
-requires special authorization beyond what is required for other taxa
-(above). This special authorization requires additional time to be
-processed, with typical lead times of 6–12 months.
-
-#### Federal Permits
-
-A specific endangered species authorization is required by the BBL to
-band or tag any [federally listed bird
-species](https://ecos.fws.gov/ecp/report/species-listings-by-tax-group?statusCategory=Listed&groupName=Birds&total=106)
-or [federally protected bat
-species](https://ecos.fws.gov/ecp/report/species-listings-by-tax-group?statusCategory=Listed&groupName=Mammals&total=80).
-Additional authorization from U.S. Fish and Wildlife Service may be
-required prior to applying for an endangered species authorization from
-the BBL. To ensure all permits requirements are met, researchers should
-contact their regional USFWS Endangered Species Program Office. Federal
-permitting requires advanced planning to accommodate approval timelines,
-and applicants are required to show extensive, species-specific
-experience in capture, handling, and tracking. For more information on
-USFWS permitting, [see this link for access to the online ePermit
-submission portal](https://fwsepermits.servicenowservices.com/fws).
-
-Tagging studies of ESA-listed bird species should include
-post-deployment monitoring to assess potential tag effects when
-possible. Monitoring is particularly important when testing new tag
-technologies or attachment methods for an ESA-listed species. Monitoring
-for tag effects may include, but is not limited to, activities such as:
-
-Implementing phased deployments to monitor a smaller subset of tagged
-birds for 48–72 hours to assess potential tagging effects prior to
-deploying additional tags (Paton et al., 2020); and
-
-Monitoring to assess potential impacts of handling/tagging on survival
-or productivity (for birds tagged during the breeding season).
-
-For bats, monitoring for tag effects is typically not required, but is
-nonetheless beneficial when feasible. Beyond tag effects, research leads
-for studies focused on ESA-listed hibernating bat species should
-anticipate additional tracking expectations, such as manual tracking to
-determine day roost, maternity locations, and/or foraging sites.
-Roosting studies for migratory tree bats may also be requested but will
-require more investment to track fast-flying bats across large spatial
-scales. In practice, roost identification for migratory tree bats will
-only be feasible if the tracked animal stays within the bounds of a
-defined area of interest.
-
-#### State Permits
-
-State permits are required for tagging most species, including
-ESA-listed species (see “general permit requirements,” above). States
-maintain their own lists of protected species that often vary in some
-respects from federal listing status, including lists of Species of
-Greatest Conservation Need (SGCN), for which state agencies may request
-additional data collection or precautions when conducting tagging
-studies. Researchers should familiarize themselves with state threatened
-and endangered species lists and SGCN lists and reach out to relevant
-state staff well before the anticipated start date of their project to
-identify specific requirements that may be imposed by state agencies.
-
-#### Importance of Coordination
-
-Coordination with state and federal agencies on development of tagging
-and monitoring plans is recommended to ensure proper permits and
-approvals are received. The agency species biologist(s) will determine
-if the proposed work provides an overall benefit to the species and can
-provide guidance on adjustments to study plans prior to submitting
-applications for permits and authorizations. Advance planning is
-critical to the study development process to obtain proper permits or
-connect with researchers with existing permits for study species.
-
 ## Bird Species Prioritization {#prioritization}
 
 ### How should we approach species prioritization for tracking birds in relation to offshore wind energy development?
@@ -845,6 +741,110 @@ for study design if seeking to study such terrestrial impacts.
 ------------------------------------------------------------------------
 
 # Tagging Logistics & Study Planning {#logistics}
+
+## Tagging Endangered Species {#esa}
+
+### What special considerations are there for tagging bird and bat species listed under the U.S. Endangered Species Act?
+
+### General permit requirements
+
+Capture, handling, and/or tagging of birds and bats is subject to
+permitting by various authorities. When planning a tracking study, it is
+the responsibility of the PI(s) (hereafter also called “researcher(s)”)
+to account for lead times for obtaining all required permits prior to
+starting the proposed work. Required permits may include:
+
+- Federal permits (e.g., U.S. Geological Survey Federal Banding and
+  Marking Permit): For birds, attachment of any type of tracking device
+  requires a federal bird banding and marking permit issued by the USGS
+  Bird Banding Laboratory (BBL) with specific authorization for tag
+  attachment on the focal species.
+
+- State collecting or marking permits are required for all bird and bat
+  tagging efforts in the state(s) where tags are to be deployed.
+
+- Local permits and/or permissions are commonly required from landowners
+  who own property on which capture/tagging activity occurs (for
+  example, a permit from U.S. Fish and Wildlife Service for work in a
+  National Wildlife Refuge, or from a town or city for work in a
+  municipal park).
+
+- Animal Care Approval from an institution or approved organization may
+  be necessary before animal handling is permitted (typically known as
+  an IACUC after the Institutional Animal Care and Use Committees that
+  provide these approvals for universities).
+
+### Permits for ESA-listed species
+
+Handling Endangered Species Act (ESA)-listed species in the U.S.
+requires special authorization beyond what is required for other taxa
+(above). This special authorization requires additional time to be
+processed, with typical lead times of 6–12 months.
+
+#### Federal Permits
+
+A specific endangered species authorization is required by the BBL to
+band or tag any [federally listed bird
+species](https://ecos.fws.gov/ecp/report/species-listings-by-tax-group?statusCategory=Listed&groupName=Birds&total=106)
+or [federally protected bat
+species](https://ecos.fws.gov/ecp/report/species-listings-by-tax-group?statusCategory=Listed&groupName=Mammals&total=80).
+Additional authorization from U.S. Fish and Wildlife Service may be
+required prior to applying for an endangered species authorization from
+the BBL. To ensure all permits requirements are met, researchers should
+contact their regional USFWS Endangered Species Program Office. Federal
+permitting requires advanced planning to accommodate approval timelines,
+and applicants are required to show extensive, species-specific
+experience in capture, handling, and tracking. For more information on
+USFWS permitting, [see this link for access to the online ePermit
+submission portal](https://fwsepermits.servicenowservices.com/fws).
+
+Tagging studies of ESA-listed bird species should include
+post-deployment monitoring to assess potential tag effects when
+possible. Monitoring is particularly important when testing new tag
+technologies or attachment methods for an ESA-listed species. Monitoring
+for tag effects may include, but is not limited to, activities such as:
+
+Implementing phased deployments to monitor a smaller subset of tagged
+birds for 48–72 hours to assess potential tagging effects prior to
+deploying additional tags (Paton et al., 2020); and
+
+Monitoring to assess potential impacts of handling/tagging on survival
+or productivity (for birds tagged during the breeding season).
+
+For bats, monitoring for tag effects is typically not required, but is
+nonetheless beneficial when feasible. Beyond tag effects, research leads
+for studies focused on ESA-listed hibernating bat species should
+anticipate additional tracking expectations, such as manual tracking to
+determine day roost, maternity locations, and/or foraging sites.
+Roosting studies for migratory tree bats may also be requested but will
+require more investment to track fast-flying bats across large spatial
+scales. In practice, roost identification for migratory tree bats will
+only be feasible if the tracked animal stays within the bounds of a
+defined area of interest.
+
+#### State Permits
+
+State permits are required for tagging most species, including
+ESA-listed species (see “general permit requirements,” above). States
+maintain their own lists of protected species that often vary in some
+respects from federal listing status, including lists of Species of
+Greatest Conservation Need (SGCN), for which state agencies may request
+additional data collection or precautions when conducting tagging
+studies. Researchers should familiarize themselves with state threatened
+and endangered species lists and SGCN lists and reach out to relevant
+state staff well before the anticipated start date of their project to
+identify specific requirements that may be imposed by state agencies.
+
+#### Importance of Coordination
+
+Coordination with state and federal agencies on development of tagging
+and monitoring plans is recommended to ensure proper permits and
+approvals are received. The agency species biologist(s) will determine
+if the proposed work provides an overall benefit to the species and can
+provide guidance on adjustments to study plans prior to submitting
+applications for permits and authorizations. Advance planning is
+critical to the study development process to obtain proper permits or
+connect with researchers with existing permits for study species.
 
 ## Motus Tag Frequencies {#freq}
 

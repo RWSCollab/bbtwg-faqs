@@ -65,9 +65,6 @@ website:
       - section: Species Selection
         href: index.qmd#species
         contents:
-          - href: index.qmd#esa
-            text: Tagging Endangered Species
-            
           - href: index.qmd#prioritization
             text: Bird Species Prioritization
 
@@ -79,6 +76,9 @@ website:
       - section: Tagging Logistics & Study Planning
         href: index.qmd#logistics
         contents:
+          - href: index.qmd#esa
+            text: Tagging Endangered Species
+
           - href: index.qmd#freq
             text: Motus Tag Frequencies
             
