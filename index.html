@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,14 +39,15 @@ ul.task-list li input[type="checkbox"] {
 <link href=".//images/t_RWSC_7hex.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-862407ccf566663fc947c63711e1e1d5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ceb31af003339d63a40b5dc25d169293.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -91,11 +95,11 @@ background: #F15A29;
 
 </head>
 
-<body class="nav-sidebar floating nav-fixed quarto-light">
+<body class="nav-sidebar floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="./index.html" class="navbar-brand navbar-brand-logo">
@@ -111,13 +115,13 @@ background: #F15A29;
           <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Introduction</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">Introduction</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
         <i class="bi bi-search"></i>
@@ -156,7 +160,7 @@ background: #F15A29;
   
   </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
     <div class="pt-lg-2 mt-2 text-center sidebar-header sidebar-header-stacked">
       <a href="./index.html" class="sidebar-logo-link">
       <img src="./images/t_RWSC_BB.png" alt="" class="sidebar-logo light-content py-0 d-lg-inline d-none">
@@ -185,12 +189,12 @@ background: #F15A29;
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="./index.html#coord-mgmt" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Coordination &amp; Data Management</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Coordination &amp; Data Management</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="false" aria-label="Toggle section: Coordination &amp; Data Management">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
       </div>
-      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html#why" class="sidebar-item-text sidebar-link">
@@ -215,12 +219,12 @@ background: #F15A29;
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="./index.html#species" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Species Selection</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Species Selection</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="false" aria-label="Toggle section: Species Selection">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
       </div>
-      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html#prioritization" class="sidebar-item-text sidebar-link">
@@ -239,12 +243,12 @@ background: #F15A29;
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="./index.html#logistics" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Tagging Logistics &amp; Study Planning</span></a>
-          <a class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="false" aria-label="Toggle section">
-            <i class="bi bi-chevron-right ms-2"></i>
-          </a> 
+ <span class="menu-text" id="quarto-sidebar-section-3-label">Tagging Logistics &amp; Study Planning</span></a>
+            <button type="button" class="sidebar-item-toggle text-start collapsed" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" aria-controls="quarto-sidebar-section-3" aria-expanded="false" aria-label="Toggle section: Tagging Logistics &amp; Study Planning">
+              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
+            </button> 
       </div>
-      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 ">  
+      <ul id="quarto-sidebar-section-3" aria-labelledby="quarto-sidebar-section-3-label" class="collapse list-unstyled sidebar-section depth1 ">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./index.html#esa" class="sidebar-item-text sidebar-link">
@@ -310,7 +314,7 @@ background: #F15A29;
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">On this page</h2>
    
   <ul>
@@ -411,7 +415,7 @@ background: #F15A29;
 </nav>
     </div>
 <!-- main -->
-<main class="content quarto-banner-title-block" id="quarto-document-content">
+<main class="content quarto-banner-title-block" id="quarto-document-content" tabindex="-1">
 
 
 
@@ -565,7 +569,7 @@ background: #F15A29;
 <p>In the project planning stage, researchers are strongly encouraged to take the following actions:</p>
 <ul>
 <li><p><strong>Attend RWSC Bird and Bat Subcommittee meetings –</strong> Subcommittee meetings are public forums that enable participants to stay up to date on offshore wildlife research being conducted by members of the RWSC community (<a href="https://rwscorg.sharepoint.com/:w:/s/BirdandBatSubcommittee/EQvOVpCvQc9JoiK2jtbMctcBejbIvVrPj-PkBlrUySMFVQ?e=hSrcCY">Meeting links and agenda</a>).</p></li>
-<li><p><strong>Reference available databases and planning tools –</strong> Researchers should review the RWSC <a href="https://rwsc.org/map">Research Planning Map</a>, the RWSC <a href="https://database.rwsc.org">Research Database</a>, the RWSC Bird and Bat Tracking Working Group <a href="https://rwscorg.sharepoint.com/:x:/s/BirdandBatSubcommittee/IQD72MBKbzvdR7TRfFY5YyfqAVPn6rrNG9GWOKfiScl1sA8?e=OQYsZg">Project Database</a>, the <a href="https://motus.org/dashboard/#f=%7B%7D">Motus Data Explorer</a>, and <a href="https://www.movebank.org/cms/movebank-main">Movebank</a> to assess current tracking work being done in a particular region or with specific species of interest. The RWSC Bird and Bat Tracking Working Group Project Database is a centralized location for information on tracking studies focused on offshore movement data. The database is managed by the Working Group and is used to update other RWSC resources (i.e.&nbsp;the Research Database and Research Planning Map) regarding studies specific to tracking birds and bats.</p></li>
+<li><p><strong>Reference available databases and planning tools –</strong> Researchers should review the RWSC <a href="https://rwsc.org/map">Research Planning Map</a>, the RWSC <a href="https://database.rwsc.org">Research Database</a>, the RWSC Bird and Bat Tracking Working Group <a href="https://rwscorg.sharepoint.com/:x:/s/BirdandBatSubcommittee/IQBGoa5ZgGoFQKmHtr-bgO56AYb-QhGwthXu3Jzr0W7pgEA?e=1UBgZE">Project Database</a>, the <a href="https://motus.org/dashboard/#f=%7B%7D">Motus Data Explorer</a>, and <a href="https://www.movebank.org/cms/movebank-main">Movebank</a> to assess current tracking work being done in a particular region or with specific species of interest. The RWSC Bird and Bat Tracking Working Group Project Database is a centralized location for information on tracking studies focused on offshore movement data. The database is managed by the Working Group and is used to update other RWSC resources (i.e.&nbsp;the Research Database and Research Planning Map) regarding studies specific to tracking birds and bats.</p></li>
 <li><p><strong>Incorporate coordination activities into project proposals, study plans, and budgets –</strong> Researchers should incorporate specific coordination actions into proposals or study plans. For example, prior to project kick-off, researchers should plan to engage with the RWSC Bird and Bat Subcommittee and/or Bird and Bat Tracking Working Group to inform selection of focal species, tag types, deployment locations, and/or other planning logistics. Researchers should also plan to provide research updates at regular intervals to the Subcommittee and/or Working Group. Recognizing that coordination requires time and effort, we recommend allocating staff time to carry out these coordination activities into project budgets.</p></li>
 <li><p><strong>Incorporate data management and sharing into project proposals, study plans, and budgets –</strong> Researchers should develop plans for making data publicly accessible (as appropriate) in databases recommended by RWSC. <a href="https://rwsc.org/rwsc-rosa-release-new-data-management-plan-template/">Data Management and Sharing Plans</a> (DMSPs) should be used to detail plans for data management in a clear and consistent manner. Staff time should be allocated in project budgets to allow for QA/QC of collected data, appropriate formatting for identified databases, database fees (if any), and other planned aspects of data management and sharing.</p></li>
 </ul>
@@ -642,7 +646,7 @@ background: #F15A29;
 <p>The selection of focal species for movement studies in relation to offshore wind should take into account potential risk (discussed above in <a href="#how-to-assess-risk-for-offshore-wind-energy-development">How to Assess Risk for Offshore Wind Energy Development</a>) alongside the following recommendations and logistical considerations. Additional information on focal species for offshore Motus movement studies can be found in The Monitoring Framework for Automated Radio Telemetry at Offshore Wind Projects in the U.S. Atlantic (Loring, Carlson, Gobeille, Makenzie, et al., 2023), available at <a href="https://motus.org/resources/collaborations/atlantic-offshore-wind" class="uri">https://motus.org/resources/collaborations/atlantic-offshore-wind</a>.</p>
 <section id="selecting-appropriate-study-methods" class="level4">
 <h4 class="anchored" data-anchor-id="selecting-appropriate-study-methods">Selecting appropriate study methods</h4>
-<p>Because Motus receiving stations are still uncommon offshore, species selection should be informed by ecology and tagging locations in relation to Motus station coverage and research questions (see Where and when should Motus compatible tags be deployed for studying birds and bats in relation to offshore wind development?). Motus can provide presence/absence data to measure exposure at an offshore wind farm equipped with Motus receivers, and, in regions with high station coverage, can help to understand potential movement pathways. Motus is not appropriate for research questions related to studying displacement of birds from a wind farm and into areas without Motus receivers to detect them. In those cases, other tag types or methods may be more appropriate for species of interest or study objectives. Additional information can be found in Section 6.0 of the <a href="https://www.nyetwg.com/_files/ugd/78f0c4_f1306a57f7274165a24fb5aa56b40c21.pdf">Avian Displacement Guidance</a> (Avian Displacement Guidance Committee, 2024).</p>
+<p>Because Motus receiving stations are still uncommon offshore, species selection should be informed by ecology and tagging locations in relation to Motus station coverage and research questions (see <a href="#deploy">Where and when should Motus compatible tags be deployed for studying birds and bats in relation to offshore wind development?</a>). Motus can provide presence/absence data to measure exposure at an offshore wind farm equipped with Motus receivers, and, in regions with high station coverage, can help to understand potential movement pathways. Motus is not appropriate for research questions related to studying displacement of birds from a wind farm and into areas without Motus receivers to detect them. In those cases, other tag types or methods may be more appropriate for species of interest or study objectives. Additional information can be found in Section 6.0 of the <a href="https://www.nyetwg.com/_files/ugd/78f0c4_f1306a57f7274165a24fb5aa56b40c21.pdf">Avian Displacement Guidance</a> (Avian Displacement Guidance Committee, 2024).</p>
 </section>
 <section id="contribute-to-regional-knowledge-base" class="level4">
 <h4 class="anchored" data-anchor-id="contribute-to-regional-knowledge-base">Contribute to regional knowledge base</h4>
@@ -652,7 +656,7 @@ background: #F15A29;
 <h4 class="anchored" data-anchor-id="other-logistical-considerations">Other logistical considerations</h4>
 <p>In addition to the considerations noted above, final species selection for Motus tracking studies requires explicit consideration of logistical feasibility. Identified limitations generally relate to:</p>
 <ul>
-<li><p><strong>Prioritizing animal safety -</strong> Limiting tag and attachment weight (relative to animal body weight) is a key factor that limits deployments of tags on specific species. Some species also suffer from reproductive or survival effects relating to handling for tag deployment, carrying tags, and/or tag attachment methods (such as harnesses), which need to be evaluated and mitigated. For additional information, see What Motus tag specifications should be used for tracking study species offshore?</p></li>
+<li><p><strong>Prioritizing animal safety -</strong> Limiting tag and attachment weight (relative to animal body weight) is a key factor that limits deployments of tags on specific species. Some species also suffer from reproductive or survival effects relating to handling for tag deployment, carrying tags, and/or tag attachment methods (such as harnesses), which need to be evaluated and mitigated. For additional information, see <a href="#tagspecs">What Motus tag specifications should be used for tracking study species offshore?</a></p></li>
 <li><p><strong>Sample sizes -</strong> The ability to reliably capture and safely tag the focal species is important for achieving adequate sample sizes to answer research questions of interest.</p></li>
 <li><p><strong>Acquiring data at necessary spatial or temporal scales -</strong> The life history stage or location at which capture is possible may not align with the locations or life history stages of interest for understanding exposure to, or interactions with, offshore wind development. For example, capture during the breeding season, combined with tag battery life and/or attachment limitations, may make it difficult to obtain data on offshore movements during post-breeding, migration, or non-breeding periods for some species.</p></li>
 </ul>
@@ -668,12 +672,12 @@ background: #F15A29;
 </section>
 <section id="wide-ranging-migratory-tree-bats" class="level3">
 <h3 class="anchored" data-anchor-id="wide-ranging-migratory-tree-bats">Wide-ranging migratory tree bats</h3>
-<p>Migratory tree bats (e.g., hoary bats, silver-haired bats, eastern red bats) are the species most frequently detected flying over open water off the U.S. Atlantic Coast (Solick &amp; Newman, 2021). These species make up a large majority of the fatalities recorded at terrestrial wind energy facilities (Lloyd et al., 2023) and appear to be attracted to wind turbines (Jonasson et al., 2025). While they are not currently protected at the federal level, all three are considered Species of Greatest Conservation Need in multiple coastal Atlantic states. Modelling studies have suggested the hoary bat is at risk of severe declines due to terrestrial wind energy-associated mortality (Friedenberg &amp; Frick, 2021), and this species was added to the USFWS listing workplan for FY 2028 (U.S. Fish and Wildlife Service, 2024). Migratory tree bats are at greatest risk of collision mortality at terrestrial wind energy facilities during the late summer to fall migration season (Lloyd et al., 2023), which corresponds to the season of highest activity offshore (Peterson et al., 2014; Solick &amp; Newman, 2021). Given these considerations, <strong>the Working Group recommends that the highest priority for tracking projects be tagging migratory tree bats during the late summer to fall migration season.</strong> To assess fall migratory movements in relation to offshore wind, tags should be deployed in the vicinity of or north of offshore wind energy areas of interest, aiming to deploy tags in the general movement path for species moving towards warmer southern climates. To maximize value of deployment, capture and tagging of bats near the coast or on islands offshore increases likelihood for movement offshore and encountering offshore wind energy areas of interest. For more recommendations about where to deploy tags on bats, see Where and when should Motus compatible tags be deployed for studying birds and bats in relation to offshore wind development?</p>
+<p>Migratory tree bats (e.g., hoary bats, silver-haired bats, eastern red bats) are the species most frequently detected flying over open water off the U.S. Atlantic Coast (Solick &amp; Newman, 2021). These species make up a large majority of the fatalities recorded at terrestrial wind energy facilities (Lloyd et al., 2023) and appear to be attracted to wind turbines (Jonasson et al., 2025). While they are not currently protected at the federal level, all three are considered Species of Greatest Conservation Need in multiple coastal Atlantic states. Modelling studies have suggested the hoary bat is at risk of severe declines due to terrestrial wind energy-associated mortality (Friedenberg &amp; Frick, 2021), and this species was added to the USFWS listing workplan for FY 2028 (U.S. Fish and Wildlife Service, 2024). Migratory tree bats are at greatest risk of collision mortality at terrestrial wind energy facilities during the late summer to fall migration season (Lloyd et al., 2023), which corresponds to the season of highest activity offshore (Peterson et al., 2014; Solick &amp; Newman, 2021). Given these considerations, <strong>the Working Group recommends that the highest priority for tracking projects be tagging migratory tree bats during the late summer to fall migration season.</strong> To assess fall migratory movements in relation to offshore wind, tags should be deployed in the vicinity of or north of offshore wind energy areas of interest, aiming to deploy tags in the general movement path for species moving towards warmer southern climates. To maximize value of deployment, capture and tagging of bats near the coast or on islands offshore increases likelihood for movement offshore and encountering offshore wind energy areas of interest. For more recommendations about where to deploy tags on bats, see <a href="#deploy">Where and when should Motus compatible tags be deployed for studying birds and bats in relation to offshore wind development?</a></p>
 <p>Migratory tree bats are at lower risk of collision at terrestrial wind facilities during spring migration, with the possible exception of silver-haired bats (Lloyd et al., 2023). Given this consideration, as well as lower Motus coverage in southern areas (which are often preferred tag deployment locations for migrating bats in the spring,) <strong>tracking of migratory tree bats during spring migration is currently a lower priority compared to fall migration for the Working Group.</strong></p>
 </section>
 <section id="hibernating-bat-species" class="level3">
 <h3 class="anchored" data-anchor-id="hibernating-bat-species">Hibernating bat species</h3>
-<p>Hibernating bats (e.g., northern long-eared bat, tri-colored bat) are sometimes discussed in the context of offshore wind energy development due to their reduced population sizes and federal protected status. Hibernating bats are less common offshore, although active season movements could potentially put them at risk during the spring, summer, and fall. <strong>The working group considers these species a low priority for coastal/offshore tracking studies at this time.</strong> Research methods to define the terrestrial impacts of offshore wind energy facilities (e.g., cable landings, transmission corridors) on rare, hibernating bat species are well-defined in regulatory frameworks and researchers should follow <a href="https://www.fws.gov/carp/media/range-wide-indiana-bat-and-northern-long-eared-bat-survey-guidelines">USFWS guidelines</a> for study design if seeking to study such terrestrial impacts.</p>
+<p>Hibernating bats (e.g., northern long-eared bat, tri-colored bat) are sometimes discussed in the context of offshore wind energy development due to their reduced population sizes and federal protected status. Hibernating bats are less common offshore, although active season movements could potentially put them at risk during the spring, summer, and fall. <strong>The working group considers these species a low priority for coastal/offshore tracking studies at this time.</strong> Research methods to define the terrestrial impacts of offshore wind energy facilities (e.g., cable landings, transmission corridors) on rare, hibernating bat species are well-defined in regulatory frameworks and researchers should follow <a href="https://www.fws.gov/media/range-wide-indiana-bat-and-northern-long-eared-bat-survey-guidelines">USFWS guidelines</a> for study design if seeking to study such terrestrial impacts.</p>
 <hr>
 </section>
 </section>
@@ -708,7 +712,7 @@ background: #F15A29;
 </section>
 <section id="state-permits" class="level4">
 <h4 class="anchored" data-anchor-id="state-permits">State Permits</h4>
-<p>State permits are required for tagging most species, including ESA-listed species (see “general permit requirements,” above). States maintain their own lists of protected species that often vary in some respects from federal listing status, including lists of Species of Greatest Conservation Need (SGCN), for which state agencies may request additional data collection or precautions when conducting tagging studies. Researchers should familiarize themselves with state threatened and endangered species lists and SGCN lists and reach out to relevant state staff well before the anticipated start date of their project to identify specific requirements that may be imposed by state agencies.</p>
+<p>State permits are required for tagging most species, including ESA-listed species (see “<a href="#general-permit-requirements">general permit requirements</a>,” above). States maintain their own lists of protected species that often vary in some respects from federal listing status, including lists of Species of Greatest Conservation Need (SGCN), for which state agencies may request additional data collection or precautions when conducting tagging studies. Researchers should familiarize themselves with state threatened and endangered species lists and SGCN lists and reach out to relevant state staff well before the anticipated start date of their project to identify specific requirements that may be imposed by state agencies.</p>
 </section>
 <section id="importance-of-coordination" class="level4">
 <h4 class="anchored" data-anchor-id="importance-of-coordination">Importance of Coordination</h4>
@@ -720,7 +724,7 @@ background: #F15A29;
 <h2 class="anchored" data-anchor-id="freq">Motus Tag Frequencies</h2>
 <section id="what-motus-tag-frequencies-are-available-and-how-should-researchers-select-which-one-to-use" class="level3" data-link="What Motus tag frequencies are available, and how should researchers select which one to use?">
 <h3 data-link="What Motus tag frequencies are available, and how should researchers select which one to use?" class="anchored" data-anchor-id="what-motus-tag-frequencies-are-available-and-how-should-researchers-select-which-one-to-use">What Motus tag frequencies are available, and how should researchers select which one to use?</h3>
-<p>Motus currently operates on two radio frequencies in the United States: 166.380 MHz (tags produced by Lotek Wireless Inc.&nbsp;and referred to as “166 MHz”) and 434 MHz (tags produced by Cellular Tracking Technologies, or CTT). Additional information on the two frequencies is available on the Motus website (<a href="https://motus.org/resources/" class="uri">https://motus.org/resources/</a>), including in the <em>Monitoring Framework for Automated Radio Telemetry at Offshore Wind Projects in the U.S. Atlantic</em> (Loring et al., 2023; available at <a href="#0">https://motus.org/resources/collaborations/atlantic-offshore-wind</a>). Due to the overall smaller antennas and ease of monitoring 434 MHz station health (discussed below), 434 MHz stations are more practical to use offshore. In addition, the lower signal-to-noise ratio of 434 MHz tags improves detection efficiency. Therefore, the Working Group generally recommends the use of 434 MHz tags for studying species’ offshore movements in the eastern U.S, while acknowledging that certain circumstances (species-specific constraints such as tag weights and locations) warrant the consideration of 166 MHz tags.</p>
+<p>Motus currently operates on two radio frequencies in the United States: 166.380 MHz (tags produced by Lotek Wireless Inc.&nbsp;and referred to as “166 MHz”) and 434 MHz (tags produced by Cellular Tracking Technologies, or CTT). Additional information on the two frequencies is available on the Motus website (<a href="https://motus.org/resources/" class="uri">https://motus.org/resources/</a>), including in the <em>Monitoring Framework for Automated Radio Telemetry at Offshore Wind Projects in the U.S. Atlantic</em> (Loring et al., 2023; available at <a href="https://motus.org/resources/collaborations/atlantic-offshore-wind/" class="uri">https://motus.org/resources/collaborations/atlantic-offshore-wind/</a>). Due to the overall smaller antennas and ease of monitoring 434 MHz station health (discussed below), 434 MHz stations are more practical to use offshore. In addition, the lower signal-to-noise ratio of 434 MHz tags improves detection efficiency. Therefore, the Working Group generally recommends the use of 434 MHz tags for studying species’ offshore movements in the eastern U.S, while acknowledging that certain circumstances (species-specific constraints such as tag weights and locations) warrant the consideration of 166 MHz tags.</p>
 <p>Beyond the 166 MHz and 434 MHz frequencies, CTT recently released a digitally coded radio transmitter that operates at a third frequency, 2.4 GHz. Tags on this frequency can be very lightweight (thus allowing them to be placed on a wider range of animals); however, stations able to detect and receive data from these tags are not yet widespread.</p>
 <p>When selecting between 166 MHz and 434 MHz tag frequencies, there are several factors to consider:</p>
 </section>
@@ -1031,11 +1035,30 @@ background: #F15A29;
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
         var filterRegex = new RegExp("https:\/\/rwscollab\.github\.io\/bbtwg-faqs\/");
+      const newWindowLabel = "(opens in a new tab)";
+      const newWindowNoteId = "quarto-ext-newwindow-label";
+      // Links reference one hidden label through aria-describedby, so the
+      // announcement never changes their accessible name.
+      var describeNewWindow = (link) => {
+        if (!window.document.getElementById(newWindowNoteId)) {
+          var newWindowNote = window.document.createElement("span");
+          newWindowNote.id = newWindowNoteId;
+          newWindowNote.hidden = true;
+          newWindowNote.textContent = newWindowLabel;
+          window.document.body.appendChild(newWindowNote);
+        }
+        var describedBy = (link.getAttribute("aria-describedby") || "").split(/\s+/).filter(Boolean);
+        if (!describedBy.includes(newWindowNoteId)) {
+          describedBy.push(newWindowNoteId);
+          link.setAttribute("aria-describedby", describedBy.join(" "));
+        }
+      }
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -1049,8 +1072,70 @@ background: #F15A29;
             if (link.getAttribute("rel") === null) {
               link.setAttribute("rel", "noopener");
             }
+            describeNewWindow(link);
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -1064,6 +1149,7 @@ background: #F15A29;
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1226,44 +1312,54 @@ background: #F15A29;
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1361,6 +1457,9 @@ background: #F15A29;
       }
     }
   });
+  </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script>
 </div> <!-- /content -->
 <footer class="footer">
