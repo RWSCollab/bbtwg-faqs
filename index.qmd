@@ -118,7 +118,8 @@ on bird and bat tagging to support coordination efforts. For all bird
 and bat tagging studies with interest in offshore movement in the U.S.
 Atlantic, it is recommended that funders and researchers coordinate with
 the RWSC Bird and Bat Tracking Working Group. The process for
-coordination is detailed in the section [RWSC Coordination Process].
+coordination is detailed in the section [RWSC Coordination
+Process](#process).
 
 Coordinating tracking studies through the RWSC Bird and Bat Tracking
 Working Group provides the following benefits:
@@ -279,7 +280,7 @@ Atlantic are being funded and carried out by state, federal, industry,
 non-profit, and academic partners. Because many of these efforts focus
 on overlapping species, regions, and study questions, early and ongoing
 coordination with the RWSC Bird and Bat Tracking Working Group is
-strongly recommended (see [Why Coordinate?]).
+strongly recommended (see [Why Coordinate?](#why)).
 
 ### Research funders
 
@@ -326,7 +327,7 @@ take the following actions:
   should review the RWSC [Research Planning Map](https://rwsc.org/map),
   the RWSC [Research Database](https://database.rwsc.org), the RWSC Bird
   and Bat Tracking Working Group [Project
-  Database](https://rwscorg.sharepoint.com/:x:/s/BirdandBatSubcommittee/IQD72MBKbzvdR7TRfFY5YyfqAVPn6rrNG9GWOKfiScl1sA8?e=OQYsZg),
+  Database](https://rwscorg.sharepoint.com/:x:/s/BirdandBatSubcommittee/IQBGoa5ZgGoFQKmHtr-bgO56AYb-QhGwthXu3Jzr0W7pgEA?e=1UBgZE),
   the [Motus Data Explorer](https://motus.org/dashboard/#f=%7B%7D), and
   [Movebank](https://www.movebank.org/cms/movebank-main) to assess
   current tracking work being done in a particular region or with
@@ -505,7 +506,7 @@ actively deploying tags) should submit a brief summary of project
 activities to the Tracking Research Database using the [new project
 submission
 form](https://forms.office.com/Pages/ResponsePage.aspx?id=uhBOd1L2EkGDeqEqbJs7eiovGHBfDmJDgfNlbwKMhY1UMkpET1daWEM5VjZON0oyTlJUS0hBMVpTMC4u)
-(see [RWSC Coordination Process]).
+(see [RWSC Coordination Process](#process)).
 
 ------------------------------------------------------------------------
 
@@ -619,11 +620,11 @@ Makenzie, et al., 2023), available at
 
 Because Motus receiving stations are still uncommon offshore, species
 selection should be informed by ecology and tagging locations in
-relation to Motus station coverage and research questions (see Where and
-when should Motus compatible tags be deployed for studying birds and
-bats in relation to offshore wind development?). Motus can provide
-presence/absence data to measure exposure at an offshore wind farm
-equipped with Motus receivers, and, in regions with high station
+relation to Motus station coverage and research questions (see [Where
+and when should Motus compatible tags be deployed for studying birds and
+bats in relation to offshore wind development?](#deploy)). Motus can
+provide presence/absence data to measure exposure at an offshore wind
+farm equipped with Motus receivers, and, in regions with high station
 coverage, can help to understand potential movement pathways. Motus is
 not appropriate for research questions related to studying displacement
 of birds from a wind farm and into areas without Motus receivers to
@@ -638,7 +639,7 @@ Guidance](https://www.nyetwg.com/_files/ugd/78f0c4_f1306a57f7274165a24fb5aa56b40
 Movement data for a selected focal species should help fill existing
 knowledge gaps and avoid unnecessary study duplication. This goal
 highlights the importance of regional coordination of tracking studies
-(see [Why Coordinate?] and [RWSC Coordination Process])
+(see [Why Coordinate?](#why) and [RWSC Coordination Process](#process))
 
 #### Other logistical considerations
 
@@ -652,8 +653,8 @@ feasibility. Identified limitations generally relate to:
   reproductive or survival effects relating to handling for tag
   deployment, carrying tags, and/or tag attachment methods (such as
   harnesses), which need to be evaluated and mitigated. For additional
-  information, see What Motus tag specifications should be used for
-  tracking study species offshore?
+  information, see [What Motus tag specifications should be used for
+  tracking study species offshore?](#tagspecs)
 
 - **Sample sizes -** The ability to reliably capture and safely tag the
   focal species is important for achieving adequate sample sizes to
@@ -710,9 +711,9 @@ moving towards warmer southern climates. To maximize value of
 deployment, capture and tagging of bats near the coast or on islands
 offshore increases likelihood for movement offshore and encountering
 offshore wind energy areas of interest. For more recommendations about
-where to deploy tags on bats, see Where and when should Motus compatible
-tags be deployed for studying birds and bats in relation to offshore
-wind development?
+where to deploy tags on bats, see [Where and when should Motus
+compatible tags be deployed for studying birds and bats in relation to
+offshore wind development?](#deploy)
 
 Migratory tree bats are at lower risk of collision at terrestrial wind
 facilities during spring migration, with the possible exception of
@@ -735,7 +736,7 @@ define the terrestrial impacts of offshore wind energy facilities (e.g.,
 cable landings, transmission corridors) on rare, hibernating bat species
 are well-defined in regulatory frameworks and researchers should follow
 [USFWS
-guidelines](https://www.fws.gov/carp/media/range-wide-indiana-bat-and-northern-long-eared-bat-survey-guidelines)
+guidelines](https://www.fws.gov/media/range-wide-indiana-bat-and-northern-long-eared-bat-survey-guidelines)
 for study design if seeking to study such terrestrial impacts.
 
 ------------------------------------------------------------------------
@@ -746,7 +747,7 @@ for study design if seeking to study such terrestrial impacts.
 
 ### What special considerations are there for tagging bird and bat species listed under the U.S. Endangered Species Act?
 
-### General permit requirements
+### General permit requirements {#general-permit-requirements}
 
 Capture, handling, and/or tagging of birds and bats is subject to
 permitting by various authorities. When planning a tracking study, it is
@@ -825,10 +826,11 @@ defined area of interest.
 #### State Permits
 
 State permits are required for tagging most species, including
-ESA-listed species (see “general permit requirements,” above). States
-maintain their own lists of protected species that often vary in some
-respects from federal listing status, including lists of Species of
-Greatest Conservation Need (SGCN), for which state agencies may request
+ESA-listed species (see “[general permit
+requirements](#general-permit-requirements),” above). States maintain
+their own lists of protected species that often vary in some respects
+from federal listing status, including lists of Species of Greatest
+Conservation Need (SGCN), for which state agencies may request
 additional data collection or precautions when conducting tagging
 studies. Researchers should familiarize themselves with state threatened
 and endangered species lists and SGCN lists and reach out to relevant
@@ -857,7 +859,7 @@ or CTT). Additional information on the two frequencies is available on
 the Motus website (<https://motus.org/resources/>), including in the
 *Monitoring Framework for Automated Radio Telemetry at Offshore Wind
 Projects in the U.S. Atlantic* (Loring et al., 2023; available at
-[https://motus.org/resources/collaborations/atlantic-offshore-wind](#0)).
+<https://motus.org/resources/collaborations/atlantic-offshore-wind/>).
 Due to the overall smaller antennas and ease of monitoring 434 MHz
 station health (discussed below), 434 MHz stations are more practical to
 use offshore. In addition, the lower signal-to-noise ratio of 434 MHz
@@ -918,7 +920,7 @@ options available for each frequency. Lotek tags (166 MHz) have more
 options for smaller bodied animals starting at 0.13 grams compared to
 CTT tags (434 MHz) starting at 0.35 grams. For additional information on
 tag specifications including weight and burst interval, see [Motus Tag
-Specifications]
+Specifications](#tagspecs)
 
 ### Infrastructure
 
@@ -981,13 +983,14 @@ sparsity of the Motus network in the southern U.S., the Working Group
 feels that tracking spring migration is not currently a priority without
 new investment in southern Motus infrastructure necessary to detect
 coastal and offshore movement in the U.S. Atlantic during northbound
-migration (see [Motus Station Coverage]). The exact timing and location
-of tag deployments will largely be influenced by species-specific
-limitations on where/when animals can be reliably captured, as well as
-species-specific constraints introduced by limitations of tag size and
-appropriate attachment methods, which together influence the longevity
-of the tag for data collection (for more information, see [Motus Tag
-Specifications] and [Bat Attachment Methods]).
+migration (see [Motus Station Coverage](#coverage)). The exact timing
+and location of tag deployments will largely be influenced by
+species-specific limitations on where/when animals can be reliably
+captured, as well as species-specific constraints introduced by
+limitations of tag size and appropriate attachment methods, which
+together influence the longevity of the tag for data collection (for
+more information, see [Motus Tag Specifications](#tagspecs) and [Bat
+Attachment Methods](#attach)).
 
 Motus station coverage in each region also needs to be considered when
 planning for tag deployment locations and timing, which is dependent to
@@ -995,18 +998,18 @@ some degree on species ecology and expected broad movement paths. Motus
 is an internationally collaborative system with varying coverage across
 the species range of birds occurring in the U.S. Atlantic. While the
 system continues to expand, gaps remain for all frequencies (see [Motus
-Station Coverage]). The Motus website’s “Explore” page provides
-information on Motus station coverage for all Motus frequencies and
-should be referenced when planning tag deployments. Careful evaluation
-of the active status for stations in a region using the data “Explore”
-Motus page is necessary to determine accurate Motus coverage. As
-technology advances, more stations may provide remote data uploads
+Station Coverage](#coverage)). The Motus website’s “Explore” page
+provides information on Motus station coverage for all Motus frequencies
+and should be referenced when planning tag deployments. Careful
+evaluation of the active status for stations in a region using the data
+“Explore” Motus page is necessary to determine accurate Motus coverage.
+As technology advances, more stations may provide remote data uploads
 providing more timely data and insight on station operational status;
 however, older stations still require manual uploads with longer periods
 between data uploads and updates on station operational status. It is
 also advised to reach out to station owners for important Motus stations
 for a project (e.g., near a tag deployment site) (see [Motus Station
-Coverage]*)*.
+Coverage](#coverage)*)*.
 
 Motus station coverage and effectiveness for detecting movement of
 tagged birds in a region can be impacted by station placement and array
@@ -1072,19 +1075,19 @@ maritime Canada, tags should be deployed in these areas in late summer
 or early fall. Spring movement of migratory bats is not well documented
 and will be much harder to quantify without a stronger Motus network in
 southern states, long-term attachment techniques (see [Bat Attachment
-Methods]), and a better grasp on reliable capture sites in the southern
-range of some species. While the committee does not recommend against
-tracking spring migration, researchers should treat such efforts as
-pilot projects that will inform future work. Motus can be useful in the
-southern range of migratory bats if tagging study designs include more
-active detection efforts and are paired with landscape-scale acoustic
-monitoring (for guidance, see NABat; <https://www.nabatmonitoring.org/>
-) or assistance by aircraft. Given the advancement of new attachment
-techniques, studies targeting long duration attachments (\>30 days)
-should consider releasing tags wherever animals are easily captured. In
-this case, more animals with tags will likely provide a window into
-large scale movements as they move through the network, regardless of
-their release location.
+Methods](#attach)), and a better grasp on reliable capture sites in the
+southern range of some species. While the committee does not recommend
+against tracking spring migration, researchers should treat such efforts
+as pilot projects that will inform future work. Motus can be useful in
+the southern range of migratory bats if tagging study designs include
+more active detection efforts and are paired with landscape-scale
+acoustic monitoring (for guidance, see NABat;
+<https://www.nabatmonitoring.org/> ) or assistance by aircraft. Given
+the advancement of new attachment techniques, studies targeting long
+duration attachments (\>30 days) should consider releasing tags wherever
+animals are easily captured. In this case, more animals with tags will
+likely provide a window into large scale movements as they move through
+the network, regardless of their release location.
 
 There are limited cases where Motus will provide useful data for
 tracking hibernating bats, due to their narrow home ranges during summer
@@ -1168,7 +1171,7 @@ Most tagging studies for bats and small birds use transmitters lighter
 than 1 g, which means limited battery life and reduced transmitter
 power, but the availability of tag specifications varies substantially
 by tag frequency and will need to be considered when purchasing tags
-(see [Motus Tag Frequencies]).
+(see [Motus Tag Frequencies](#freq)).
 
 ### Burst interval
 
@@ -1192,9 +1195,10 @@ bat species do not tolerate tags well and will groom the tags off. When
 paired with secure attachment techniques (e.g., suturing, collaring, or
 harnessing), longer burst intervals may allow for greater tag longevity
 and potential long-distance tracking. For additional information on tag
-attachment methods for bats, see [Bat Attachment Methods] or visit the
-Motus website (<https://docs.motus.org/en/tags/tag-deployment>) for
-attachment methods for birds.
+attachment methods for bats, see [Bat Attachment Methods](#attach) or
+visit the Motus website
+(<https://docs.motus.org/en/tags/tag-deployment>) for attachment methods
+for birds.
 
 Tag frequency may also impact decisions related to burst interval.
 Frequency-specific impacts of noise interference and detection range
@@ -1207,7 +1211,7 @@ tag. The longevity of a tag will also vary depending on the frequency,
 due to differences in coding and the power needed to transmit signals.
 Motus-compatible tags are available in three different frequencies:
 166.380 MHz, 434 MHz, and a newer 2.4 GHz. For discussion of Motus tag
-frequencies, see [Motus Tag Frequencies]
+frequencies, see [Motus Tag Frequencies](#freq)
 
 Estimated tag lifespans for Lotek nanotags (166.380 MHz) are available
 online (<https://www.lotek.com/products/nanotags/>). Contact Cellular
@@ -1244,8 +1248,8 @@ methods for widespread adoption.
 
 Most stations in North America operate on at least one of the two main
 Motus radio frequencies (166.380 MHz and 434 MHz; see [Motus Tag
-Frequencies]). Dual-mode stations (operating on both frequencies) are
-becoming more common in some areas. Another frequency, 2.4 GHz, was
+Frequencies](#freq)). Dual-mode stations (operating on both frequencies)
+are becoming more common in some areas. Another frequency, 2.4 GHz, was
 recently introduced by the company Cellular Tracking Technologies
 ([CTT](https://celltracktech.com/)), which can be paired in a dual-mode
 or tri-mode set-up.
@@ -1340,7 +1344,7 @@ devices. While Blū tags can be detected using the Bluetooth network,
 expanding coverage of 2.4 GHz through upgrading existing stations or
 deploying new tri-mode stations, as practical, will expand its general
 utility, which could be especially helpful for tracking very small birds
-and bats (see [Motus Tag Frequencies]).
+and bats (see [Motus Tag Frequencies](#freq)).
 
 ### Maintaining and expanding a strong Motus array
 
